@@ -108,6 +108,18 @@ The report includes the following KPIs:
 - Dataset (where redistribution is permitted)
 - Dashboard Screenshots
 
+## Project Screenshots
+
+## Dashboard Preview
+
+![Main Dashboard](Screenshots/Dashboard.png)
+
+![Sales Analysis](Screenshots/Sales_Analysis.png)
+
+![Profit Analysis](Screenshots/Profit_Analysis.png)
+
+![YoY_Growth_Analysis](Screenshots/YoY_Growth_Analysis.png)
+
 ## Author
 
 **Tejas Tumsare**
