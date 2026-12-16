@@ -110,14 +110,17 @@ The report includes the following KPIs:
 
 ## Project Screenshots
 
-## Dashboard Preview
+## 1.Dashboard Preview
 
 ![Main Dashboard](Screenshots/Dashboard.png)
 
+## 2.Sales Analysis Preview
 ![Sales Analysis](Screenshots/Sales_Analysis.png)
 
+## 3.Profit Analysis Preview
 ![Profit Analysis](Screenshots/Profit_Analysis.png)
 
+## 2.YoY_Growth Analysis Preview
 ![YoY_Growth_Analysis](Screenshots/YoY_Growth_Analysis.png)
 
 ## Author
